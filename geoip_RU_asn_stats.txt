@@ -1,0 +1,25 @@
+Generated UTC: 2026-12-05T12:40:58.988459+00:00
+ipverse aggregated.json files: 97656
+RIR delegated-stats registered RU ASNs: 5785
+Curated Russian-company ASN allowlist entries: 54
+Curated company ASNs with ipverse BGP data: 50
+Selected RIR-RU or company ASNs with ipverse BGP data: 5006
+Unique prefixes originated by RIR-RU ASNs: 21551
+Unique prefixes originated by curated Russian-company ASNs: 3177
+Unique prefixes in RU BGP layer (RIR-RU OR company allowlist): 21564
+Raw selected IPv4 prefix records (RIR-RU OR company allowlist): 19751
+Raw selected IPv6 prefix records (RIR-RU OR company allowlist): 1907
+Raw company-allowlisted IPv4 prefix records: 2990
+Raw company-allowlisted IPv6 prefix records: 195
+Raw RIR-RU IPv4 prefix records: 19742
+Raw RIR-RU IPv6 prefix records: 1903
+Unique global ipverse prefixes: 520989
+Raw global IPv4 prefix records: 427551
+Raw global IPv6 prefix records: 97638
+Prefixes originated by multiple selected ASNs: 88
+Company ASN ipverse countryCode distribution (audit only): KZ=2, RU=49, TR=1
+RIR-RU ASN ipverse countryCode mismatches (audit only): UNKNOWN=263
+Invalid/default prefixes skipped: 0
+Country handling: ipverse countryCode is not used as an inclusion filter for a selected RIR-RU or company ASN.
+Scope: announced prefixes present in ipverse aggregated.json observations (up to 90 days), not a real-time or historical-complete RIB.
+ASN allowlist semantics: only prefixes originated by the listed ASN are imported; peer/upstream ASNs are not recursively included.
