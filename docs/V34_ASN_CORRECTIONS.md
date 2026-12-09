@@ -29,6 +29,6 @@ The unmodified workflow reproduced the published original DAT byte for byte (SHA
 - RU IPv4: 49,530,207 → 49,525,599. Exactly 4,608 removed across seven CIDRs, zero added. Bedrock SAS accounts for 4,096 and the old DataIX entry for 512.
 - RU IPv6: nine CIDRs removed, zero added. Old origins were Bedrock SAS (two), DataIX (two) and AS200676 (five).
 - PRIVATE coverage was identical. 2GIS, Gazprombank and the other newly listed genuine Russian origins already had coverage through the independent RIR/BGP path on this snapshot.
-- Corrected test DAT SHA-256: `82edca0cb995bba62db3b1383fe168d70d27bdb00a0e8f4e807c7c994061e7a1`. Daily builds can differ as upstream sources rotate.
+- Corrected test DAT SHA-256: `82edca0cb995bba62db3b1383fe168d70d27bdb00a0e8f4e807c7c994061e7a1`. Scheduled builds can differ as upstream sources rotate.
 
 - Go builder tests, workflow validation and sing-box checks passed. The compiled RU and PRIVATE SRS files were decompiled and matched the DAT.

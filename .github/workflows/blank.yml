@@ -3,8 +3,8 @@ name: Build GeoIP RU/DIRECT CLIENT v34 (Hydra DIRECT+WHITELIST merged; expanded 
 on:
   workflow_dispatch:
   schedule:
-    # Daily refresh; existing RU sources remain the base, ASN/BGP only supplements.
-    - cron: "45 3 * * *"
+    # Weekly refresh (Monday, 03:45 UTC); existing RU sources remain the base, ASN/BGP only supplements.
+    - cron: "45 3 * * 1"
   push:
     branches:
       - main
